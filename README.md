@@ -1,16 +1,14 @@
-## Hi there 👋
 
-<!--
-**mrkzukaritas/mrkzukaritas** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hola soy Stefanie Bermudez
+[![linkedin](https://img.shields.io/badge/linkedin-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/maria-stefanie-bermudez-gomez-1450bb1b5/)
 
-Here are some ideas to get you started:
+Estudiante de Ingenieria de sistemas en la universidad de Ibague
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+## 🚀 About Me
+Soy una persona con experiencia en programación
+en lenguajes como Python, Java, C++, HTML, CSS y JavaScript. Destaco por mi capacidad para trabajar en equipo, resolver problemas de manera eficiente y aprender rápidamente. Comprometida con el desarrollo de soluciones tecnológicas innovadoras.
+## GitHub stats
+[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=mrkzukaritas&theme=youtube-dark&hide_border=true&locale=es&short_numbers=true)](https://git.io/streak-stats)
+
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=mrkzukaritas&layout=compact)
